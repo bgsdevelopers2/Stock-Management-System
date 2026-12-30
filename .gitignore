@@ -1,0 +1,13 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Root-only dependency directories (leading slash keeps nested frontend vendor assets tracked)
+/vendor/
+/node_modules/
+
+# Logs and OS metadata
+*.log
+.DS_Store
+Thumbs.db
